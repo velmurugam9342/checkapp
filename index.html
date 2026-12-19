@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17152d">
+  <title>My Task Manager | Velmurugan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="eyebrow"><span class="sparkle">✦</span> YOUR PERSONAL WORKSPACE</div>
+      <h1>My Task <span>Manager</span></h1>
+      <p class="subtitle">Stay focused. Get things done, one task at a time.</p>
+    </header>
+
+    <section class="stats" aria-label="Task summary">
+      <article class="stat-card total-card">
+        <span class="stat-icon">▤</span>
+        <div><p>Total tasks</p><strong id="total-count">0</strong></div>
+      </article>
+      <article class="stat-card done-card">
+        <span class="stat-icon">✓</span>
+        <div><p>Completed</p><strong id="completed-count">0</strong></div>
+      </article>
+      <article class="stat-card left-card">
+        <span class="stat-icon">◷</span>
+        <div><p>Remaining</p><strong id="remaining-count">0</strong></div>
+      </article>
+    </section>
+
+    <section class="task-panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">LET'S BE PRODUCTIVE</p>
+          <h2>Today's tasks <span class="heading-sparkle">✦</span></h2>
+        </div>
+        <span class="live-pill"><span></span> YOUR LIST</span>
+      </div>
+
+      <form id="task-form" class="add-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" maxlength="120" placeholder="What do you need to do?" autocomplete="off">
+        <button type="submit" class="add-button"><span>＋</span> Add task</button>
+      </form>
+      <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+
+      <div class="list-toolbar">
+        <h3>Your list <span id="list-count" class="count-badge">0</span></h3>
+        <span class="saved-label"><span class="saved-dot"></span> Auto-saved</span>
+      </div>
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+      <div id="empty-state" class="empty-state">
+        <div class="empty-illustration">✧</div>
+        <h3>No tasks yet</h3>
+        <p>Add your first task above and make today count!</p>
+      </div>
+    </section>
+
+    <footer>Made with <span>♥</span> by Velmurugan A. <small>Your tasks stay saved in this browser.</small></footer>
+  </main>
+</body>
+</html>
